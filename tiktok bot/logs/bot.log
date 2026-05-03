@@ -1,0 +1,384 @@
+2026-04-19 22:41:05.874 | INFO     | __main__:main:14 - Starting bot...
+2026-04-19 22:41:29.489 | INFO     | app.handlers.downloader:tiktok_download_handler:23 - Processing TikTok URL: https://vt.tiktok.com/ZSHEkJqH6/ from user 1255405548
+2026-04-19 22:41:35.242 | INFO     | app.handlers.downloader:tiktok_download_handler:61 - Successfully sent video to user 1255405548
+2026-04-19 22:49:08.566 | ERROR    | __main__:main:32 - Failed to connect to Redis: Error 111 connecting to localhost:6379. Connect call failed ('127.0.0.1', 6379).
+2026-04-19 22:49:08.581 | INFO     | __main__:main:64 - Bot started and polling...
+2026-04-19 22:49:08.582 | INFO     | __main__:on_startup:14 - Bot is starting up...
+2026-04-19 22:49:23.129 | INFO     | __main__:on_shutdown:18 - Bot is shutting down...
+2026-04-19 22:49:38.521 | INFO     | __main__:main:30 - Connected to Redis successfully
+2026-04-19 22:49:38.536 | INFO     | __main__:main:64 - Bot started and polling...
+2026-04-19 22:49:38.536 | INFO     | __main__:on_startup:14 - Bot is starting up...
+2026-04-19 22:50:11.612 | INFO     | app.handlers.downloader:tiktok_download_handler:32 - Processing TikTok URL: https://vt.tiktok.com/ZSHEk7rDK/
+2026-04-19 22:51:06.096 | INFO     | app.handlers.downloader:tiktok_download_handler:32 - Processing TikTok URL: https://vt.tiktok.com/ZSHEB1tDk/
+2026-04-19 22:53:15.374 | INFO     | __main__:on_shutdown:18 - Bot is shutting down...
+2026-04-19 22:53:17.294 | INFO     | __main__:main:41 - Connected to Redis successfully
+2026-04-19 22:53:17.310 | INFO     | __main__:main:73 - Bot started and polling...
+2026-04-19 22:53:17.310 | INFO     | __main__:on_startup:26 - Bot is starting up...
+2026-04-19 23:01:03.274 | INFO     | __main__:on_shutdown:30 - Bot is shutting down...
+2026-04-19 23:01:25.653 | INFO     | __main__:main:28 - --- [SILENT STEALTH MODE ACTIVE] ---
+2026-04-19 23:01:25.655 | INFO     | __main__:main:33 - Redis link: ACTIVE
+2026-04-19 23:01:25.670 | INFO     | __main__:main:59 - Polling in Stealth Mode...
+2026-04-19 23:01:25.671 | INFO     | __main__:on_startup:16 - Silent Node booting...
+2026-04-19 23:01:25.671 | INFO     | app.core.telemetry:start_telemetry_server:36 - Telemetry server started at http://0.0.0.0:8080
+2026-04-19 23:06:58.219 | INFO     | __main__:on_shutdown:23 - Silent Node shutting down...
+2026-04-19 23:07:00.501 | INFO     | __main__:main:28 - --- [SILENT STEALTH MODE ACTIVE] ---
+2026-04-19 23:07:00.503 | INFO     | __main__:main:33 - Redis link: ACTIVE
+2026-04-19 23:07:00.519 | INFO     | __main__:main:59 - Polling in Stealth Mode...
+2026-04-19 23:07:00.519 | INFO     | __main__:on_startup:16 - Silent Node booting...
+2026-04-19 23:07:00.519 | INFO     | app.core.telemetry:start_telemetry_server:36 - Telemetry server started at http://0.0.0.0:8080
+2026-04-19 23:07:28.528 | INFO     | app.handlers.downloader:universal_download_handler:34 - Processing Instagram: https://www.instagram.com/reel/DUBOoqBkVxn/?igsh=MW9rdGNwcWV4ZHcwOQ==
+2026-04-19 23:07:29.134 | ERROR    | app.services.instagram:fetch_info:60 - Instagram fetch error: Client error '400 Bad Request' for url 'https://api.cobalt.tools/api/json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+Traceback (most recent call last):
+
+  File "/home/blackgonza/Desktop/tiktok bot/main.py", line 70, in <module>
+    asyncio.run(main())
+    │       │   └ <function main at 0x7c730621ca40>
+    │       └ <function run at 0x7c7309f1e340>
+    └ <module 'asyncio' from '/usr/lib/python3.12/asyncio/__init__.py'>
+
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           │      │   └ <coroutine object main at 0x7c730634ac50>
+           │      └ <function Runner.run at 0x7c730950c360>
+           └ <asyncio.runners.Runner object at 0x7c7306738740>
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<main() running at /home/blackgonza/Desktop/tiktok bot/main.py:60> wait_for=<Future pending ...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7c7309501f80>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7c7306738740>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 674, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7c7309501ee0>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 641, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7c7309503ce0>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1987, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7c7309b9e200>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c730571ef80>()>
+  File "/usr/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c730571ef80>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c730571ef80>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c730571ef80>()>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+                     │    │           │    │         └ {'dispatcher': <Dispatcher '0x7c730639bcb0'>, 'bots': (<aiogram.client.bot.Bot object at 0x7c73063d4320>,), 'redis': <redis.a...
+                     │    │           │    └ Update(update_id=495595450, message=Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)),...
+                     │    │           └ <aiogram.client.bot.Bot object at 0x7c73063d4320>
+                     │    └ <function Dispatcher.feed_update at 0x7c7307322160>
+                     └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+                     │    │      └ <function TelegramEventObserver.wrap_outer_middleware at 0x7c7307320b80>
+                     │    └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c730621b3b0>
+                     └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Update(update_id=495595450, message=Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)),...
+                 └ functools.partial(<aiogram.dispatcher.middlewares.user_context.UserContextMiddleware object at 0x7c730621b4d0>, functools.par...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Update(update_id=495595450, message=Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)),...
+                 └ functools.partial(<aiogram.fsm.middleware.FSMContextMiddleware object at 0x7c730621b500>, functools.partial(<app.core.middlew...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Update(update_id=495595450, message=Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)),...
+                 └ functools.partial(<app.core.middlewares.LoggingMiddleware object at 0x7c730621b620>, <function TelegramEventObserver.trigger ...
+
+  File "/home/blackgonza/Desktop/tiktok bot/app/core/middlewares.py", line 63, in __call__
+    result = await handler(event, data)
+                   │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                   │       └ Update(update_id=495595450, message=Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)),...
+                   └ <function TelegramEventObserver.trigger at 0x7c73062444a0>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │             └ Update(update_id=495595450, message=Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)),...
+                 └ <function CallableObject.call at 0x7c7306244720>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+                 └ functools.partial(<bound method Dispatcher._listen_update of <Dispatcher '0x7c730639bcb0'>>, Update(update_id=495595450, mess...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+                 │    │                           │                  │        └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │    │                           │                  └ Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 │    │                           └ 'message'
+                 │    └ <function Router.propagate_event at 0x7c7307321760>
+                 └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │        │                     │               └ Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x7c73062449a0>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x7c7307320b80>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c7306308770>
+
+  File "/home/blackgonza/Desktop/tiktok bot/app/core/middlewares.py", line 43, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 └ <function Router.propagate_event.<locals>._wrapped at 0x7c7306244ae0>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 155, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x7c7307321800>
+                 └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+                     │      │                           │                  │        └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                     │      │                           │                  └ Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                     │      │                           └ 'message'
+                     │      └ <function Router.propagate_event at 0x7c7307321760>
+                     └ <Router '0x7c7306782330'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │        │                     │               └ Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x7c7306244b80>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x7c7307320b80>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c7306780e90>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 155, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x7c7307321800>
+                 └ <Router '0x7c7306782330'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+                     │        │       │        └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                     │        │       └ Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                     │        └ <function TelegramEventObserver.trigger at 0x7c7307320cc0>
+                     └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c7306780e90>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │             └ Message(message_id=639, date=datetime.datetime(2026, 4, 19, 19, 7, 28, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 └ <function CallableObject.call at 0x7c7306244900>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+                 └ functools.partial(<function universal_download_handler at 0x7c730621c040>, Message(message_id=639, date=datetime.datetime(202...
+
+  File "/home/blackgonza/Desktop/tiktok bot/app/handlers/downloader.py", line 42, in universal_download_handler
+    info = await service.fetch_info(url)
+                 │       │          └ 'https://www.instagram.com/reel/DUBOoqBkVxn/?igsh=MW9rdGNwcWV4ZHcwOQ=='
+                 │       └ <function InstagramService.fetch_info at 0x7c7306203c40>
+                 └ <app.services.instagram.InstagramService object at 0x7c73069a3260>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<app.services.instagram.InstagramService object at 0x7c73069a3260>, 'https://www.instagram.com/reel/DUBOoqBkVxn/?igsh=MW9rdG...
+                 │    └ <function InstagramService.fetch_info at 0x7c73062039c0>
+                 └ <AsyncRetrying object at 0x7c7306219640 (stop=<tenacity.stop.stop_after_attempt object at 0x7c73067822d0>, wait=<tenacity.wai...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<app.services.instagram.InstagramService object at 0x7c73069a3260>, 'https://www.instagram.com/reel/DUBOoqBkVxn/?igsh=MW9rdG...
+                   └ <function InstagramService.fetch_info at 0x7c73062039c0>
+
+> File "/home/blackgonza/Desktop/tiktok bot/app/services/instagram.py", line 47, in fetch_info
+    response.raise_for_status()
+    │        └ <function Response.raise_for_status at 0x7c73066565c0>
+    └ <Response [400 Bad Request]>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+          │               │                │                 └ <Response [400 Bad Request]>
+          │               │                └ <Request('POST', 'https://api.cobalt.tools/api/json')>
+          │               └ "Client error '400 Bad Request' for url 'https://api.cobalt.tools/api/json'\nFor more information check: https://developer.mo...
+          └ <class 'httpx.HTTPStatusError'>
+
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://api.cobalt.tools/api/json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-04-19 23:08:59.767 | INFO     | app.handlers.downloader:universal_download_handler:34 - Processing Instagram: https://www.instagram.com/reel/DTCfrKcD59h/?igsh=MTc2NGgwbWVlaHZiZw==
+2026-04-19 23:09:00.088 | ERROR    | app.services.instagram:fetch_info:60 - Instagram fetch error: Client error '400 Bad Request' for url 'https://api.cobalt.tools/api/json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+Traceback (most recent call last):
+
+  File "/home/blackgonza/Desktop/tiktok bot/main.py", line 70, in <module>
+    asyncio.run(main())
+    │       │   └ <function main at 0x7c730621ca40>
+    │       └ <function run at 0x7c7309f1e340>
+    └ <module 'asyncio' from '/usr/lib/python3.12/asyncio/__init__.py'>
+
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           │      │   └ <coroutine object main at 0x7c730634ac50>
+           │      └ <function Runner.run at 0x7c730950c360>
+           └ <asyncio.runners.Runner object at 0x7c7306738740>
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<main() running at /home/blackgonza/Desktop/tiktok bot/main.py:60> wait_for=<Future pending ...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7c7309501f80>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7c7306738740>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 674, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7c7309501ee0>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 641, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7c7309503ce0>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1987, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7c7309b9e200>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c7306248250>()>
+  File "/usr/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c7306248250>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c7306248250>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x7c7306248250>()>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+                     │    │           │    │         └ {'dispatcher': <Dispatcher '0x7c730639bcb0'>, 'bots': (<aiogram.client.bot.Bot object at 0x7c73063d4320>,), 'redis': <redis.a...
+                     │    │           │    └ Update(update_id=495595451, message=Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)),...
+                     │    │           └ <aiogram.client.bot.Bot object at 0x7c73063d4320>
+                     │    └ <function Dispatcher.feed_update at 0x7c7307322160>
+                     └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+                     │    │      └ <function TelegramEventObserver.wrap_outer_middleware at 0x7c7307320b80>
+                     │    └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c730621b3b0>
+                     └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 27, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Update(update_id=495595451, message=Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)),...
+                 └ functools.partial(<aiogram.dispatcher.middlewares.user_context.UserContextMiddleware object at 0x7c730621b4d0>, functools.par...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 58, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Update(update_id=495595451, message=Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)),...
+                 └ functools.partial(<aiogram.fsm.middleware.FSMContextMiddleware object at 0x7c730621b500>, functools.partial(<app.core.middlew...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 43, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Update(update_id=495595451, message=Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)),...
+                 └ functools.partial(<app.core.middlewares.LoggingMiddleware object at 0x7c730621b620>, <function TelegramEventObserver.trigger ...
+
+  File "/home/blackgonza/Desktop/tiktok bot/app/core/middlewares.py", line 63, in __call__
+    result = await handler(event, data)
+                   │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                   │       └ Update(update_id=495595451, message=Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)),...
+                   └ <function TelegramEventObserver.trigger at 0x7c730678ab60>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │             └ Update(update_id=495595451, message=Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)),...
+                 └ <function CallableObject.call at 0x7c7305738400>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+                 └ functools.partial(<bound method Dispatcher._listen_update of <Dispatcher '0x7c730639bcb0'>>, Update(update_id=495595451, mess...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+                 │    │                           │                  │        └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │    │                           │                  └ Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 │    │                           └ 'message'
+                 │    └ <function Router.propagate_event at 0x7c7307321760>
+                 └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │        │                     │               └ Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x7c7305738c20>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x7c7307320b80>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c7306308770>
+
+  File "/home/blackgonza/Desktop/tiktok bot/app/core/middlewares.py", line 43, in __call__
+    return await handler(event, data)
+                 │       │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │       └ Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 └ <function Router.propagate_event.<locals>._wrapped at 0x7c7305738cc0>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 155, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x7c7307321800>
+                 └ <Dispatcher '0x7c730639bcb0'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+                     │      │                           │                  │        └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                     │      │                           │                  └ Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                     │      │                           └ 'message'
+                     │      └ <function Router.propagate_event at 0x7c7307321760>
+                     └ <Router '0x7c7306782330'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │        │                     │               └ Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x7c73057387c0>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x7c7307320b80>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c7306780e90>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 155, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x7c7307321800>
+                 └ <Router '0x7c7306782330'>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+                     │        │       │        └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                     │        │       └ Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                     │        └ <function TelegramEventObserver.trigger at 0x7c7307320cc0>
+                     └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x7c7306780e90>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'redis': <redis.asyncio.client.Redis(<redis.asyncio.connection.ConnectionPool(<redis.asyncio.connection.Connection(host=loca...
+                 │             └ Message(message_id=640, date=datetime.datetime(2026, 4, 19, 19, 8, 59, tzinfo=TzInfo(0)), chat=Chat(id=1255405548, type='priv...
+                 └ <function CallableObject.call at 0x7c7305738d60>
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 71, in call
+    return await wrapped()
+                 └ functools.partial(<function universal_download_handler at 0x7c730621c040>, Message(message_id=640, date=datetime.datetime(202...
+
+  File "/home/blackgonza/Desktop/tiktok bot/app/handlers/downloader.py", line 42, in universal_download_handler
+    info = await service.fetch_info(url)
+                 │       │          └ 'https://www.instagram.com/reel/DTCfrKcD59h/?igsh=MTc2NGgwbWVlaHZiZw=='
+                 │       └ <function InstagramService.fetch_info at 0x7c7306203c40>
+                 └ <app.services.instagram.InstagramService object at 0x7c7306248bc0>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<app.services.instagram.InstagramService object at 0x7c7306248bc0>, 'https://www.instagram.com/reel/DTCfrKcD59h/?igsh=MTc2NG...
+                 │    └ <function InstagramService.fetch_info at 0x7c73062039c0>
+                 └ <AsyncRetrying object at 0x7c730621bcb0 (stop=<tenacity.stop.stop_after_attempt object at 0x7c73067822d0>, wait=<tenacity.wai...
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<app.services.instagram.InstagramService object at 0x7c7306248bc0>, 'https://www.instagram.com/reel/DTCfrKcD59h/?igsh=MTc2NG...
+                   └ <function InstagramService.fetch_info at 0x7c73062039c0>
+
+> File "/home/blackgonza/Desktop/tiktok bot/app/services/instagram.py", line 47, in fetch_info
+    response.raise_for_status()
+    │        └ <function Response.raise_for_status at 0x7c73066565c0>
+    └ <Response [400 Bad Request]>
+
+  File "/home/blackgonza/.local/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+          │               │                │                 └ <Response [400 Bad Request]>
+          │               │                └ <Request('POST', 'https://api.cobalt.tools/api/json')>
+          │               └ "Client error '400 Bad Request' for url 'https://api.cobalt.tools/api/json'\nFor more information check: https://developer.mo...
+          └ <class 'httpx.HTTPStatusError'>
+
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://api.cobalt.tools/api/json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-04-19 23:10:17.311 | INFO     | __main__:on_shutdown:23 - Silent Node shutting down...
+2026-04-19 23:10:34.684 | INFO     | __main__:main:28 - --- [SILENT STEALTH MODE ACTIVE] ---
+2026-04-19 23:10:34.686 | INFO     | __main__:main:33 - Redis link: ACTIVE
+2026-04-19 23:10:34.702 | INFO     | __main__:main:59 - Polling in Stealth Mode...
+2026-04-19 23:10:34.702 | INFO     | __main__:on_startup:16 - Silent Node booting...
+2026-04-19 23:10:34.702 | INFO     | app.core.telemetry:start_telemetry_server:36 - Telemetry server started at http://0.0.0.0:8080
+2026-04-19 23:10:40.181 | INFO     | app.handlers.downloader:universal_download_handler:34 - Processing Instagram: https://www.instagram.com/reel/DTCfrKcD59h/?igsh=MTc2NGgwbWVlaHZiZw==
+2026-04-19 23:11:31.513 | INFO     | app.handlers.downloader:universal_download_handler:34 - Processing Instagram: https://www.instagram.com/reel/DXTz_LkDlt_/?igsh=MXN2YmRwcDNna2FrZg==

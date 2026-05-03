@@ -1,0 +1,12 @@
+aiogram>=3.0.0
+httpx[http2]
+pydantic-settings
+loguru
+python-dotenv
+redis
+tenacity
+ujson
+arq
+aiohttp
+prometheus-client
+yt-dlp
